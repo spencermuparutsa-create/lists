@@ -1,24 +1,25 @@
-import pgzrun 
+import pgzrun
 import random
 
+WIDTH = 500
+HEIGHT = 500
 
-WIDTH = 450
-HEIGHT = 450
+cat = Actor("cat")
+mouse = Actor("mouse")
 
+cat.x = random.randint(0,500)
+cat.y = random.randint(0,500)
 
-turtle = Actor("image")
+mouse.x = random.randint(0,500)
+mouse.y = random.randint(0,500)
 
-turtle.x = 255
-
-turtle.y = 255
-
-msg = "catch the turtle"
 
 def draw():
-    screen.fill("white")
-    turtle.draw()
-    screen.draw.text(msg,(100,100),color = ("black"))
 
+    screen.blit("background",(0,0))
+    cat.draw()
+    mouse.draw()
 
 
 pgzrun.go()
+    
